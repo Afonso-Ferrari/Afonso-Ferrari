@@ -18,7 +18,6 @@
 * 📐 **[Calculadora-RESMAT](https://github.com/zGUSTA/Calculadora-RESMAT):** Calculadora estrutural interativa em Python para análise de vigas e barras (equilíbrio, esforços internos, tensões e fatores de segurança) desenvolvida com apoio de IA.
 - 📁 **[Virtual-Exams](#)**: Sistema desktop em Java + MySQL para gestão de prontuários com hash SHA-256.
 - 📁 **[Elevator-Control-System](#)**: Automação em C/C++ com Arduino, comunicação I2C e PWM.
-
 ---
 
 📫 **Como me encontrar:**  
